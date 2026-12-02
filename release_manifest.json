@@ -1,0 +1,27 @@
+{
+  "version": "v1.0",
+  "game": "Rebus (Japan) SLPS-01343",
+  "patches": [
+    {
+      "xdelta": "Rebus_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 34183796,
+        "md5": "66c7621c65fe86a55e96489c736808d0",
+        "sha1": "87a9c2da10a20f77b09f32d8fa0f17c0a7926bc2",
+        "sha256": "4740ac4e16a402eb81611e40bc001df22458062bc0668f4919222f285a5807c4"
+      },
+      "source": {
+        "size": 533294832,
+        "md5": "6e748915b032d95906378979d639b36c",
+        "sha1": "a833cab3b66bbc9b3e7ebdfdb595206ceef7bfbe",
+        "sha256": "597eb1d0c528c8c3bada63115fdfb3e55e4beeb1e9cebc0169a12fb43b183258"
+      },
+      "result": {
+        "size": 533294832,
+        "md5": "2e66b34b5ba5830cbfdb64bbbe8e1ef6",
+        "sha1": "8028fa8d7405cf7fc4e29222da3bb824aa13451b",
+        "sha256": "bc14ef660ade625a333788340c5830a328f2ffb07672810ff20cbf0c791acc32"
+      }
+    }
+  ]
+}
